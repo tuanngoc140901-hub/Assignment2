@@ -1,0 +1,11 @@
+file(REMOVE_RECURSE
+  "config/sdkconfig.h"
+  "config/sdkconfig.cmake"
+  "bootloader/bootloader.elf"
+  "bootloader/bootloader.bin"
+  "bootloader/bootloader.map"
+  "error_concealment.bin"
+  "flash_project_args"
+  "error_concealment.map"
+  "project_elf_src_esp32.c"
+)
